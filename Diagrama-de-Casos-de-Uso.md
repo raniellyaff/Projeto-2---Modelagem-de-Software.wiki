@@ -68,10 +68,10 @@ Identificação | UC-07
 Função | Gerenciar Zonas
 Atores | Equipe Operacional
 Pré-condição | Equipe operacional autenticada no sistema.
-Pós-condição | Zona cadastrada, alterada ou atualizada no sistema.
-Fluxo principal | 1. A equipe operacional acessa o módulo de gerenciamento de zonas. 2. O sistema exibe as zonas cadastradas. 3. A equipe seleciona a opção cadastrar, alterar ou remover zona. 4. A equipe informa os dados da zona e sua localização geográfica. 5. O sistema valida as informações. 6. O sistema registra as alterações.
-Fluxo Alternativo | 5a. Zona já cadastrada: o sistema informa duplicidade e solicita correção.
-Fluxo Exceção | 5b. Dados inválidos ou localização inconsistente: o sistema informa erro e solicita nova tentativa.
+Pós-condição | Zona de estacionamento permitida cadastrada, alterada ou atualizada no sistema.
+Fluxo principal | 1. A equipe operacional acessa o módulo de gerenciamento de zonas. 2. O sistema exibe as zonas de estacionamento cadastradas no mapa. 3. A equipe operacional seleciona a opção cadastrar, alterar ou remover uma zona permitida. 4. A equipe define a área geográfica da zona no mapa. 5. A equipe informa as características e restrições da zona. 6. O sistema valida as informações da área cadastrada. 7. O sistema registra as alterações realizadas.
+Fluxo Alternativo | 6a. Zona já cadastrada: o sistema informa duplicidade e solicita ajustes.
+Fluxo Exceção | 6b. Localização inválida ou erro na definição da área: o sistema informa a inconsistência e solicita nova tentativa.
 
 Identificação | UC-08
 -- | --
