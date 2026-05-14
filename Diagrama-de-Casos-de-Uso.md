@@ -16,12 +16,12 @@ Fluxo Exceção | 2a. Falha ao carregar o mapa: o sistema informa erro e solicit
 Identificação | UC-02
 -- | --
 Função | Alugar Veículo
-Atores | Usuário, Instituição de Pagamento
+Atores | Usuário (Comum, Estudante, Professor), Instituição de Pagamento
 Pré-condição | Usuário autenticado e veículo disponível.
-Pós-condição | Veículo desbloqueado e viagem iniciada.
-Fluxo principal | 1. O usuário consulta os veículos disponíveis. 2. O usuário seleciona um veículo. 3. O usuário escolhe reservar ou desbloquear via QR Code. 4. O sistema verifica a disponibilidade. 5. O sistema calcula a tarifa inicial. 6. O sistema envia a solicitação para a Instituição de Pagamento. 7. O pagamento é autorizado. 8. O sistema altera o status do veículo para "Em uso". 9. A viagem é iniciada.
-Fluxo Alternativo | 4a. Veículo reservado por outro usuário: o sistema informa indisponibilidade e solicita nova escolha.
-Fluxo Exceção | 7a. Pagamento recusado: o sistema informa erro e cancela o desbloqueio.
+Pós-condição | Veículo desbloqueado, viagem finalizada e cobrança registrada.
+Fluxo principal | 1. O usuário consulta os veículos disponíveis. 2. O usuário seleciona um veículo. 3. O usuário escolhe reservar ou desbloquear via QR Code. 4. O sistema verifica a disponibilidade do veículo. 5. O sistema calcula a tarifa da corrida. 6. O sistema envia a solicitação para a Instituição de Pagamento. 7. O pagamento é autorizado. 8. O sistema altera o status do veículo para "Em uso". 9. A viagem é iniciada. 10. O usuário encerra a viagem em uma área permitida. 11. O sistema calcula o valor final da corrida. 12. O sistema registra a cobrança e finaliza a viagem.
+Fluxo Alternativo | 5a. Caso o usuário seja estudante ou professor com vínculo validado, o sistema aplica desconto de 20% no valor por minuto utilizado. 5b. Caso o usuário possua créditos disponíveis do programa de incentivo, o sistema informa o saldo e permite utilizá-los na corrida atual. 10a. Caso o veículo seja devolvido em uma estação de alta demanda, o sistema adiciona créditos para utilização em viagens futuras.
+Fluxo Exceção | 7a. Pagamento recusado: o sistema informa erro e cancela o desbloqueio. 10b. Caso a viagem seja encerrada fora de uma área permitida, o sistema impede a finalização da corrida.
 
 Identificação | UC-03
 -- | --
