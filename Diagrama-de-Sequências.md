@@ -3,6 +3,7 @@
 
 
 ## UC-02: Alugar Veículo
-<img width="1481" height="1372" alt="UC2" src="https://github.com/user-attachments/assets/89824e12-4156-4dc2-8ad7-a7454fc74cf0" />
+<img width="1164" height="922" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (3)" src="https://github.com/user-attachments/assets/4a29c1cd-0453-4144-8a85-2a603505c7ec" />
+
 
 ## UC-03: Cadastrar Veículos
