@@ -1,5 +1,5 @@
 ## UC-01: Consultar Veículo
-<img width="381" height="481" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (1)" src="https://github.com/user-attachments/assets/d318023f-ff87-4de7-8153-c1e4e29443c8" />
+<img width="381" height="382" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (2)" src="https://github.com/user-attachments/assets/1ead3332-3162-4741-af09-762fa907e241" />
 
 
 ## UC-02: Alugar Veículo
