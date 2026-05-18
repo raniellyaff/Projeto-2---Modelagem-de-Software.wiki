@@ -14,3 +14,12 @@
 
 ## UC-05: Reservar Veículo
 <img width="522" height="362" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (6)" src="https://github.com/user-attachments/assets/9553085c-7b33-401c-aef1-fc47aa15e290" />
+
+## UC-06: Aplicar Limite de Velocidade
+<img width="501" height="361" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (7)" src="https://github.com/user-attachments/assets/2b8f31e4-a661-4fc2-a0c7-cf4c48211d9a" />
+
+## UC-07: Gerenciar Zona de Estacionamento
+<img width="487" height="241" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (8)" src="https://github.com/user-attachments/assets/73c5437a-02b2-4089-b7c2-c0cb72b61ba4" />
+
+## UC-08: Cadastrar Usuário
+<img width="454" height="241" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (9)" src="https://github.com/user-attachments/assets/fb0d0da3-b3b0-45aa-8505-54a29e5a7d06" />
