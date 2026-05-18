@@ -11,3 +11,6 @@
 
 ## UC-04: Gerar Relatórios
 <img width="451" height="321" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (5)" src="https://github.com/user-attachments/assets/4e5ebbb4-025d-4625-a67f-cebe679045f5" />
+
+## UC-05: Reservar Veículo
+<img width="522" height="362" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (6)" src="https://github.com/user-attachments/assets/9553085c-7b33-401c-aef1-fc47aa15e290" />
