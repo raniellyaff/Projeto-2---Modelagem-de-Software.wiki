@@ -8,3 +8,6 @@
 
 ## UC-03: Cadastrar Veículos
 <img width="451" height="321" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (4)" src="https://github.com/user-attachments/assets/01e41753-1bb8-4d7a-90b5-69c4c83099c3" />
+
+## UC-04: Gerar Relatórios
+<img width="451" height="321" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (5)" src="https://github.com/user-attachments/assets/4e5ebbb4-025d-4625-a67f-cebe679045f5" />
