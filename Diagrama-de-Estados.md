@@ -16,6 +16,13 @@
 ## Pagamento
 <img width="947" height="224" alt="image" src="https://github.com/user-attachments/assets/a57f6d93-e805-49f3-afba-e75c1dbb7cb2" />
 
+## Veículo
+<img width="908" height="760" alt="image" src="https://github.com/user-attachments/assets/cd4436fc-6c17-4349-997c-a6143898fff1" />
+
+## GPS
+<img width="1097" height="140" alt="image" src="https://github.com/user-attachments/assets/6fc1d6e3-5338-4459-83b1-f83fc6c3b77e" />
+
+
 
 
 
