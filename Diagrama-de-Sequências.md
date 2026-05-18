@@ -22,4 +22,4 @@
 <img width="487" height="241" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (8)" src="https://github.com/user-attachments/assets/73c5437a-02b2-4089-b7c2-c0cb72b61ba4" />
 
 ## UC-08: Cadastrar Usuário
-<img width="454" height="241" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (9)" src="https://github.com/user-attachments/assets/fb0d0da3-b3b0-45aa-8505-54a29e5a7d06" />
+<img width="460" height="241" alt="Diagramas - Projeto 2-Diagrama de Sequência drawio (9)" src="https://github.com/user-attachments/assets/9252a7f7-cd31-43ce-8b65-0b688a34bb01" />
